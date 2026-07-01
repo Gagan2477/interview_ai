@@ -2,6 +2,8 @@
 
 An AI-powered web app that helps you prepare for job interviews. Upload your resume, add a job description and a short self-description, and get a tailored interview report — likely technical and behavioral questions, skill gaps, a day-by-day prep plan, and an ATS-friendly tailored resume you can download as a PDF.
 
+🔗 **Repo:** [github.com/Gagan2477/interview_ai](https://github.com/Gagan2477/interview_ai)
+
 ## Features
 
 - 🔐 **Authentication** — register/login with JWT stored in an HTTP-only cookie, plus a token blacklist for logout
@@ -34,7 +36,7 @@ An AI-powered web app that helps you prepare for job interviews. Upload your res
 ## Project Structure
 
 ```
-interview-ai-yt/
+interview_ai/
 ├── Backend/
 │   ├── server.js                 # entry point
 │   └── src/
@@ -65,8 +67,8 @@ interview-ai-yt/
 ### 1. Clone the repo
 
 ```bash
-git clone <your-repo-url>
-cd interview-ai-yt
+git clone https://github.com/Gagan2477/interview_ai.git
+cd interview_ai
 ```
 
 ### 2. Backend setup
